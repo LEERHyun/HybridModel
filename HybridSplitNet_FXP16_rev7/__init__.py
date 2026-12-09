@@ -1,1 +1,1 @@
-from HybridSplitNet_FXP16_rev7.hybridsplitnet_fxp16 import HybridSplitNet
+from HybridSplitNet_FXP16_rev7 import 
