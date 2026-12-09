@@ -1,1 +1,1 @@
-from HybridSplitNet_FXP16_rev7.hybridsplitnet_fxp16 import
+from HybridSplitNet_FXP16_rev7.hybridsplitnet_fxp16 import HybridSplitNet, FxpConfig, compare_float_vs_fxp, FXP_STATS
