@@ -1,1 +1,1 @@
-from HybridSplitNet_FXP16_rev7 import hybridsplitnet_fxp16, load_hybridsplitnet, verify_rtl_bitexact
+from HybridSplitNet_FXP16_rev7.hybridsplitnet_fxp16 import
